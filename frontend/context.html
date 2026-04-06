@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Editor de contexto clínico — Estética Lumière Demo">
+  <title>Contexto Clínico — Estética Lumière</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="context-page">
+
+  <!-- HEADER -->
+  <header class="context-header">
+    <div class="context-header-left">
+      <a href="/" class="back-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <polyline points="15 18 9 12 15 6"/>
+        </svg>
+        Volver al Chat
+      </a>
+      <h1>Configuración de Contexto</h1>
+    </div>
+    <div>
+      <button id="btn-save" class="btn-primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/>
+          <polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/>
+        </svg>
+        Guardar Cambios
+      </button>
+    </div>
+  </header>
+
+  <!-- BODY -->
+  <div class="context-body">
+
+    <!-- INFO GENERAL -->
+    <section class="context-section" id="section-clinica">
+      <div class="context-section-header">
+        <h2>
+          <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+            <polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+          Información de la Clínica
+        </h2>
+      </div>
+      <div class="context-section-body">
+        <div class="service-card-grid two-col">
+          <div class="context-field">
+            <label>Nombre</label>
+            <input type="text" id="clinica-nombre" />
+          </div>
+          <div class="context-field">
+            <label>Teléfono</label>
+            <input type="text" id="clinica-telefono" />
+          </div>
+          <div class="context-field">
+            <label>Dirección</label>
+            <input type="text" id="clinica-direccion" />
+          </div>
+          <div class="context-field">
+            <label>WhatsApp</label>
+            <input type="text" id="clinica-whatsapp" />
+          </div>
+          <div class="context-field">
+            <label>Email</label>
+            <input type="text" id="clinica-email" />
+          </div>
+          <div class="context-field">
+            <label>Sitio Web</label>
+            <input type="text" id="clinica-sitio_web" />
+          </div>
+          <div class="context-field full-width">
+            <label>Descripción</label>
+            <textarea id="clinica-descripcion" rows="3"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORARIOS -->
+    <section class="context-section" id="section-horarios">
+      <div class="context-section-header">
+        <h2>
+          <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+          </svg>
+          Horarios de Atención
+        </h2>
+      </div>
+      <div class="context-section-body">
+        <div class="service-card-grid two-col">
+          <div class="context-field">
+            <label>Lunes a Viernes</label>
+            <input type="text" id="horarios-lunes_a_viernes" />
+          </div>
+          <div class="context-field">
+            <label>Sábados</label>
+            <input type="text" id="horarios-sabados" />
+          </div>
+          <div class="context-field">
+            <label>Domingos</label>
+            <input type="text" id="horarios-domingos" />
+          </div>
+          <div class="context-field">
+            <label>Feriados</label>
+            <input type="text" id="horarios-feriados" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="context-section" id="section-servicios">
+      <div class="context-section-header">
+        <h2>
+          <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+          Servicios
+        </h2>
+      </div>
+      <div class="context-section-body" id="services-container">
+        <!-- Services loaded dynamically -->
+      </div>
+    </section>
+
+    <!-- PROFESIONALES -->
+    <section class="context-section" id="section-profesionales">
+      <div class="context-section-header">
+        <h2>
+          <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+          Profesionales
+        </h2>
+      </div>
+      <div class="context-section-body" id="professionals-container">
+        <!-- Professionals loaded dynamically -->
+      </div>
+    </section>
+
+    <!-- TURNOS DISPONIBLES -->
+    <section class="context-section" id="section-turnos">
+      <div class="context-section-header">
+        <h2>
+          <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+            <line x1="16" y1="2" x2="16" y2="6"/>
+            <line x1="8" y1="2" x2="8" y2="6"/>
+            <line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+          Turnos Disponibles
+        </h2>
+      </div>
+      <div class="context-section-body" id="turnos-container">
+        <!-- Turnos loaded dynamically -->
+      </div>
+    </section>
+
+    <!-- POLÍTICAS -->
+    <section class="context-section" id="section-politicas">
+      <div class="context-section-header">
+        <h2>
+          <svg class="section-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+          Políticas y Notas
+        </h2>
+      </div>
+      <div class="context-section-body">
+        <div class="context-field">
+          <label>Cancelación</label>
+          <input type="text" id="politicas-cancelacion" />
+        </div>
+        <div class="context-field">
+          <label>Formas de Pago</label>
+          <input type="text" id="politicas-formas_de_pago" />
+        </div>
+        <div class="context-field">
+          <label>Primera Consulta</label>
+          <input type="text" id="politicas-primera_consulta" />
+        </div>
+        <div class="context-field">
+          <label>Promociones</label>
+          <input type="text" id="politicas-promociones" />
+        </div>
+        <div class="context-field">
+          <label>Notas Adicionales</label>
+          <textarea id="notas-adicionales" rows="3"></textarea>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast">✓ Cambios guardados correctamente</div>
+
+  <script src="js/context.js"></script>
+</body>
+</html>

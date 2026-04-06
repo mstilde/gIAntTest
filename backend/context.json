@@ -1,0 +1,201 @@
+{
+  "clinica": {
+    "nombre": "Estética Lumière",
+    "direccion": "Av. Santa Fe 2450, Piso 3, CABA",
+    "telefono": "+54 11 5555-0100",
+    "whatsapp": "+54 11 5555-0100",
+    "email": "turnos@estetica-lumiere.com.ar",
+    "sitio_web": "www.estetica-lumiere.com.ar",
+    "descripcion": "Clínica de estética premium con más de 15 años de experiencia. Nos especializamos en tratamientos faciales y corporales de última generación con resultados naturales y seguros."
+  },
+  "servicios": [
+    {
+      "nombre": "Botox (Toxina Botulínica)",
+      "descripcion": "Tratamiento para suavizar arrugas de expresión en frente, entrecejo y patas de gallo. Resultados visibles en 3-5 días.",
+      "precio_desde": 85000,
+      "precio_hasta": 150000,
+      "moneda": "ARS",
+      "duracion_sesion": "30 minutos",
+      "frecuencia": "Cada 4-6 meses",
+      "categoria": "Facial"
+    },
+    {
+      "nombre": "Ácido Hialurónico (Rellenos)",
+      "descripcion": "Relleno dérmico para dar volumen a labios, pómulos, surcos nasogenianos y ojeras. Efecto inmediato y natural.",
+      "precio_desde": 95000,
+      "precio_hasta": 180000,
+      "moneda": "ARS",
+      "duracion_sesion": "45 minutos",
+      "frecuencia": "Cada 8-12 meses",
+      "categoria": "Facial"
+    },
+    {
+      "nombre": "Peeling Químico",
+      "descripcion": "Exfoliación profunda para renovar la piel, tratar manchas, acné y mejorar la textura. Diferentes intensidades según necesidad.",
+      "precio_desde": 35000,
+      "precio_hasta": 65000,
+      "moneda": "ARS",
+      "duracion_sesion": "40 minutos",
+      "frecuencia": "Cada 3-4 semanas (serie de 4-6 sesiones)",
+      "categoria": "Facial"
+    },
+    {
+      "nombre": "Microagujas (Microneedling)",
+      "descripcion": "Estimulación de colágeno mediante microperforaciones controladas. Ideal para cicatrices de acné, poros dilatados y rejuvenecimiento.",
+      "precio_desde": 40000,
+      "precio_hasta": 70000,
+      "moneda": "ARS",
+      "duracion_sesion": "50 minutos",
+      "frecuencia": "Cada 4-6 semanas (serie de 3-4 sesiones)",
+      "categoria": "Facial"
+    },
+    {
+      "nombre": "Depilación Láser",
+      "descripcion": "Eliminación definitiva del vello con tecnología láser de diodo. Apto para todo tipo de piel.",
+      "precio_desde": 15000,
+      "precio_hasta": 85000,
+      "moneda": "ARS",
+      "duracion_sesion": "15-60 minutos según zona",
+      "frecuencia": "Cada 4-6 semanas (serie de 8-10 sesiones)",
+      "categoria": "Corporal"
+    },
+    {
+      "nombre": "Limpieza Facial Profunda",
+      "descripcion": "Tratamiento completo de limpieza, extracción, hidratación y protección. Incluye alta frecuencia y máscara personalizada.",
+      "precio_desde": 25000,
+      "precio_hasta": 40000,
+      "moneda": "ARS",
+      "duracion_sesion": "60 minutos",
+      "frecuencia": "Mensual",
+      "categoria": "Facial"
+    },
+    {
+      "nombre": "Rinomodelación (sin cirugía)",
+      "descripcion": "Corrección estética de la nariz con ácido hialurónico. Sin anestesia general, sin tiempo de recuperación.",
+      "precio_desde": 120000,
+      "precio_hasta": 200000,
+      "moneda": "ARS",
+      "duracion_sesion": "30 minutos",
+      "frecuencia": "Cada 12-18 meses",
+      "categoria": "Facial"
+    },
+    {
+      "nombre": "Plasma Rico en Plaquetas (PRP)",
+      "descripcion": "Bioestimulación con tu propia sangre para rejuvenecer la piel y estimular el crecimiento capilar.",
+      "precio_desde": 45000,
+      "precio_hasta": 75000,
+      "moneda": "ARS",
+      "duracion_sesion": "45 minutos",
+      "frecuencia": "Cada 4-6 semanas (serie de 3 sesiones)",
+      "categoria": "Facial / Capilar"
+    },
+    {
+      "nombre": "Criolipólisis",
+      "descripcion": "Reducción de grasa localizada mediante frío controlado. Sin cirugía, sin agujas, sin tiempo de recuperación.",
+      "precio_desde": 60000,
+      "precio_hasta": 120000,
+      "moneda": "ARS",
+      "duracion_sesion": "60 minutos por zona",
+      "frecuencia": "1-3 sesiones por zona, cada 6-8 semanas",
+      "categoria": "Corporal"
+    }
+  ],
+  "profesionales": [
+    {
+      "nombre": "Dra. Valentina López",
+      "especialidad": "Medicina Estética - Directora Médica",
+      "matricula": "MN 142.587",
+      "descripcion": "Especialista en tratamientos inyectables y rejuvenecimiento facial. 15 años de experiencia."
+    },
+    {
+      "nombre": "Dr. Martín Ruiz",
+      "especialidad": "Dermatología Estética",
+      "matricula": "MN 138.921",
+      "descripcion": "Especialista en peelings, tratamientos láser y patologías dermatológicas estéticas."
+    },
+    {
+      "nombre": "Lic. Camila Torres",
+      "especialidad": "Cosmetología y Estética Corporal",
+      "matricula": "MP 8.234",
+      "descripcion": "Especialista en tratamientos corporales, limpiezas faciales y protocolos de hidratación."
+    }
+  ],
+  "horarios": {
+    "lunes_a_viernes": "9:00 a 19:00",
+    "sabados": "9:00 a 14:00",
+    "domingos": "Cerrado",
+    "feriados": "Cerrado (consultar disponibilidad especial)"
+  },
+  "turnos_disponibles": [
+    {
+      "fecha": "2026-04-07",
+      "dia": "Lunes",
+      "horarios_libres": [
+        "10:00",
+        "11:30",
+        "14:00",
+        "16:00",
+        "17:30"
+      ]
+    },
+    {
+      "fecha": "2026-04-08",
+      "dia": "Martes",
+      "horarios_libres": [
+        "9:00",
+        "10:30",
+        "13:00",
+        "15:00",
+        "18:00"
+      ]
+    },
+    {
+      "fecha": "2026-04-09",
+      "dia": "Miércoles",
+      "horarios_libres": [
+        "9:30",
+        "11:00",
+        "14:30",
+        "16:30"
+      ]
+    },
+    {
+      "fecha": "2026-04-10",
+      "dia": "Jueves",
+      "horarios_libres": [
+        "10:00",
+        "12:00",
+        "15:00",
+        "17:00",
+        "18:30"
+      ]
+    },
+    {
+      "fecha": "2026-04-11",
+      "dia": "Viernes",
+      "horarios_libres": [
+        "9:00",
+        "11:00",
+        "13:30",
+        "16:00"
+      ]
+    },
+    {
+      "fecha": "2026-04-12",
+      "dia": "Sábado",
+      "horarios_libres": [
+        "9:00",
+        "10:00",
+        "11:00",
+        "12:30"
+      ]
+    }
+  ],
+  "politicas": {
+    "cancelacion": "Se puede cancelar o reprogramar el turno con al menos 24 horas de anticipación sin cargo.",
+    "formas_de_pago": "Efectivo, tarjeta de débito/crédito (hasta 6 cuotas sin interés), transferencia bancaria, Mercado Pago.",
+    "primera_consulta": "La primera consulta de evaluación es sin cargo y sin compromiso.",
+    "promociones": "10% de descuento en paquetes de 3 o más sesiones. 15% de descuento pagando en efectivo o transferencia."
+  },
+  "notas_adicionales": "Todos los tratamientos incluyen una evaluación previa personalizada. Se trabaja con productos premium importados y tecnología de última generación. La clínica cumple con todas las normativas sanitarias vigentes."
+}
